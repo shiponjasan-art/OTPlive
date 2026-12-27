@@ -1,0 +1,6 @@
+{
+  "name": "OTP Bridge — Telegram SMS Console",
+  "description": "Manage phone number ranges, forward OTPs from SMS providers to Telegram Bot, Group, and Channel, track 0.02 per-OTP rewards, and handle withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
